@@ -102,6 +102,8 @@ ReviewReport_YYYYMMDD.pptx
 
 ## セットアップ方法
 
+Node.js 22.12 以上が必要です。
+
 ```bash
 npm install
 ```
@@ -113,6 +115,8 @@ npm.cmd install
 ```
 
 ## 開発起動
+
+Electron 本体は `npm install` では入らず、初回の起動時に自動でダウンロードされます（Electron 42 以降の仕様）。
 
 ```bash
 npm start
